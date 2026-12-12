@@ -1,0 +1,40 @@
+/* Simple styling keeps the focus on the lesson and the code. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #eef1ff;
+  background: #101426;
+}
+
+.container { width: 100%; max-width: 850px; margin: 0 auto; }
+.hero { padding: 35px 0 25px; }
+.eyebrow { color: #9d8cff; font-size: .8rem; font-weight: 700; letter-spacing: .14em; }
+h1 { margin: 8px 0; font-size: clamp(2.2rem, 6vw, 3.7rem); line-height: 1.1; }
+.subtitle { color: #b8bfd8; font-size: 1.15rem; }
+
+.card {
+  margin: 20px 0;
+  padding: 25px;
+  border: 1px solid #303957;
+  border-radius: 14px;
+  background: #1a223b;
+}
+
+h2 { margin-top: 0; color: #b6aaff; }
+.concepts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.concepts span {
+  padding: 8px 14px;
+  border: 1px solid #6554c0;
+  border-radius: 8px;
+  color: #e2dcff;
+  background: #29264d;
+  font-family: monospace;
+}
+.hint { margin-bottom: 0; color: #a9b5d7; font-size: .95rem; }
+code { padding: 2px 6px; border-radius: 5px; color: #d9d0ff; background: #303957; }
+.challenge { border-color: #6554c0; }
+footer { padding: 20px 0; color: #8994b5; text-align: center; font-size: .9rem; }
